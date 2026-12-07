@@ -1,0 +1,5 @@
+GCN (2 layers): 0.996 +- 0.004 (5 seeds)
+GCN, edges removed: 0.864 +- 0.050 (5 seeds)
+GCN (3 layers): 0.997 +- 0.007 (5 seeds)
+SAGE (2 layers): 0.996 +- 0.002 (5 seeds)
+Logistic, features only: 0.871 +- 0.053 (5 seeds)
